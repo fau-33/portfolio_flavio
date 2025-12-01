@@ -313,7 +313,7 @@ document.addEventListener("DOMContentLoaded", function () {
     skillsObserver.observe(skillsSection);
   }
 
-  // Header visibility
+  
   let lastScrollTop = 0;
   const header = document.getElementById("header");
   window.addEventListener("scroll", () => {
@@ -324,4 +324,3 @@ document.addEventListener("DOMContentLoaded", function () {
     lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
   });
 });
-

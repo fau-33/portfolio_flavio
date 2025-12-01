@@ -1,885 +1,486 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfólio | Flávio Félix</title>
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Flávio Félix</title>
 
-    <!-- Google Fonts (Poppins) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Google Fonts (Poppins) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
-  <body class="antialiased">
-    <!-- Header -->
-    <header
-      id="header"
-      class="glass fixed top-0 left-0 right-0 z-50 transition-all duration-300"
-    >
-      <div
-        class="container mx-auto px-6 py-4 flex justify-between items-center"
-      >
-        <a href="#" id="home-link" class="text-2xl font-bold text-accent"
-          >FF.</a
-        >
-        <nav class="hidden md:flex items-center space-x-8">
-          <a
-            href="#about"
-            class="nav-link hover:text-accent transition-colors duration-300"
-            >Sobre</a
-          >
-          <a
-            href="#skills"
-            class="nav-link hover:text-accent transition-colors duration-300"
-            >Habilidades</a
-          >
-          <a
-            href="#projects"
-            class="nav-link hover:text-accent transition-colors duration-300"
-            >Todos os Projetos</a
-          >
-          <a
-            href="#"
-            id="main-projects-link"
-            class="text-accent hover:underline transition-colors duration-300"
-            >Projetos Principais</a
-          >
-        </nav>
-        <a
-          href="https://www.linkedin.com/in/flavio-felix/"
-          target="_blank"
-          class="hidden md:block border border-accent text-accent px-4 py-2 rounded-md hover:bg-accent hover:text-slate-900 transition-all duration-300"
-        >
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="antialiased">
+  <!-- Header -->
+  <header id="header" class="glass fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" id="home-link" class="text-2xl font-bold text-accent">FF.</a>
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#about" class="nav-link hover:text-accent transition-colors duration-300">Sobre</a>
+        <a href="#skills" class="nav-link hover:text-accent transition-colors duration-300">Habilidades</a>
+        <a href="#projects" class="nav-link hover:text-accent transition-colors duration-300">Todos os Projetos</a>
+        <a href="#" id="main-projects-link" class="text-accent hover:underline transition-colors duration-300">Projetos
+          Principais</a>
+      </nav>
+      <a href="https://www.linkedin.com/in/flavio-felix/" target="_blank"
+        class="hidden md:block border border-accent text-accent px-4 py-2 rounded-md hover:bg-accent hover:text-slate-900 transition-all duration-300">
+        LinkedIn
+      </a>
+      <button id="mobile-menu-button" class="md:hidden text-accent">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden">
+      <nav class="flex flex-col items-center space-y-4 py-4">
+        <a href="#about" class="nav-link hover:text-accent transition-colors duration-300">Sobre</a>
+        <a href="#skills" class="nav-link hover:text-accent transition-colors duration-300">Habilidades</a>
+        <a href="#projects" class="nav-link hover:text-accent transition-colors duration-300">Todos os Projetos</a>
+        <a href="#" id="main-projects-link-mobile"
+          class="text-accent hover:underline transition-colors duration-300">Projetos Principais</a>
+        <a href="https://www.linkedin.com/in/flavio-felix/" target="_blank"
+          class="mt-4 border border-accent text-accent px-4 py-2 rounded-md hover:bg-accent hover:text-slate-900 transition-all duration-300">
           LinkedIn
         </a>
-        <button id="mobile-menu-button" class="md:hidden text-accent">
-          <i data-lucide="menu"></i>
-        </button>
-      </div>
-      <!-- Mobile Menu -->
-      <div id="mobile-menu" class="hidden md:hidden">
-        <nav class="flex flex-col items-center space-y-4 py-4">
-          <a
-            href="#about"
-            class="nav-link hover:text-accent transition-colors duration-300"
-            >Sobre</a
-          >
-          <a
-            href="#skills"
-            class="nav-link hover:text-accent transition-colors duration-300"
-            >Habilidades</a
-          >
-          <a
-            href="#projects"
-            class="nav-link hover:text-accent transition-colors duration-300"
-            >Todos os Projetos</a
-          >
-          <a
-            href="#"
-            id="main-projects-link-mobile"
-            class="text-accent hover:underline transition-colors duration-300"
-            >Projetos Principais</a
-          >
-          <a
-            href="https://www.linkedin.com/in/flavio-felix/"
-            target="_blank"
-            class="mt-4 border border-accent text-accent px-4 py-2 rounded-md hover:bg-accent hover:text-slate-900 transition-all duration-300"
-          >
-            LinkedIn
-          </a>
-        </nav>
-      </div>
-    </header>
-
-    <div id="main-content">
-      <main class="container mx-auto px-6">
-        <!-- Hero Section -->
-        <section
-          id="home"
-          class="min-h-screen flex flex-col justify-center items-start"
-        >
-          <div class="max-w-4xl">
-            <p class="text-accent text-lg mb-4">Olá, meu nome é</p>
-            <h1
-              class="text-4xl sm:text-6xl md:text-7xl font-bold text-slate-100 mt-16"
-            >
-              Flávio Félix
-            </h1>
-            <div class="w-24 h-1 bg-accent rounded-full mt-4 mb-2"></div>
-            <h2
-              class="text-3xl sm:text-5xl md:text-6xl font-bold text-slate-400 mt-2"
-            >
-              Eu construo para a
-              <span id="typing-text" class="text-accent typing-cursor"></span>
-            </h2>
-            <p class="mt-6 max-w-2xl text-lg text-slate-400">
-              Sou um desenvolvedor apaixonado por criar soluções digitais
-              inovadoras e experiências de usuário memoráveis. Especializado em
-              tecnologias modernas para construir aplicações web robustas e
-              escaláveis.
-            </p>
-            <div class="mt-8 flex flex-wrap gap-4">
-              <a
-                href="#projects"
-                class="bg-accent text-slate-900 font-bold py-3 px-8 rounded-md hover:bg-opacity-80 transition-all duration-300"
-              >
-                Veja meus projetos
-              </a>
-              <a
-                href="./curriculo/seu_cv.pdf"
-                download="CV_Flavio_Felix.pdf"
-                class="border border-accent text-accent font-bold py-3 px-8 rounded-md hover:bg-accent hover:text-slate-900 transition-all duration-300"
-              >
-                Download CV
-              </a>
-            </div>
-          </div>
-          <section id="featured-carousel" class="w-full mt-14">
-            <div
-              class="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 shadow-xl overflow-hidden relative"
-            >
-              <div class="flex justify-between items-center mb-6">
-                <div>
-                  <p class="text-accent text-sm uppercase tracking-widest">
-                    Projetos Principais
-                  </p>
-                  <h3 class="text-2xl md:text-3xl font-semibold text-slate-100">
-                    Destaques em Construção
-                  </h3>
-                </div>
-                <div class="hidden sm:flex gap-3">
-                  <button
-                    id="carousel-prev"
-                    class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
-                    aria-label="Projeto anterior"
-                  >
-                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                  </button>
-                  <button
-                    id="carousel-next"
-                    class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
-                    aria-label="Próximo projeto"
-                  >
-                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="relative">
-                <div
-                  id="carousel-track"
-                  class="flex transition-transform duration-500 ease-out"
-                >
-                  <!-- Slides injected via JS -->
-                </div>
-                <div class="sm:hidden flex justify-end gap-3 mt-4">
-                  <button
-                    id="carousel-prev-mobile"
-                    class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
-                    aria-label="Projeto anterior"
-                  >
-                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                  </button>
-                  <button
-                    id="carousel-next-mobile"
-                    class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
-                    aria-label="Próximo projeto"
-                  >
-                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                  </button>
-                </div>
-              </div>
-              <div
-                id="carousel-indicators"
-                class="flex justify-center gap-3 mt-6"
-                aria-label="Indicadores do carrossel"
-              ></div>
-            </div>
-          </section>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="py-24 fade-in-section">
-          <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
-            <span class="text-accent">01.</span> Sobre Mim
-          </h2>
-          <div class="w-24 h-1 bg-accent mx-auto mb-12"></div>
-          <div class="grid grid-cols-1 md:grid-cols-5 gap-12 items-center">
-            <div class="md:col-span-3 text-lg text-slate-400 space-y-4">
-              <p>
-                Olá! Sou Flávio, um entusiasta da tecnologia com um forte foco
-                em desenvolvimento Full Stack. Minha jornada na programação
-                começou com um simples "Hello, World!" e desde então, tenho me
-                dedicado a aprender e dominar as ferramentas que moldam a web
-                moderna, do Frontend ao Backend.
-              </p>
-              <p>
-                Acredito que a melhor forma de aprender é construindo. Por isso,
-                estou sempre envolvido em novos projetos, seja para aprimorar
-                minhas habilidades ou para transformar ideias em realidade.
-                Tenho experiência em todo o ciclo de vida do desenvolvimento de
-                software, desde o conceito inicial até o deploy em produção.
-              </p>
-            </div>
-            <div class="md:col-span-2 flex justify-center">
-              <div
-                class="w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden relative group"
-              >
-                <img
-                  src="https://avatars.githubusercontent.com/u/42551220?v=4"
-                  alt="Foto de Flávio Félix"
-                  class="w-full h-full object-cover"
-                />
-                <div
-                  class="absolute inset-0 bg-accent opacity-0 group-hover:opacity-30 transition-opacity duration-300"
-                ></div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="py-24 fade-in-section">
-          <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
-            <span class="text-accent">02.</span> Habilidades
-          </h2>
-          <div class="w-24 h-1 bg-accent mx-auto mb-12"></div>
-          <div
-            class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 text-center"
-          >
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="90"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
-                class="h-12 w-12 rounded mb-2"
-              />
-              <p class="font-semibold text-slate-300">JavaScript</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="85"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">React</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="80"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">Node.js</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="75"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">Python</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="70"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">Docker</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="85"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">MySQL</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="95"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">HTML5</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="90"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">CSS3</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="65"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">Java</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="85"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">Git</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="45"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">Ruby</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="80"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">TypeScript</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="75"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
-                class="h-12 w-12 mb-2"
-              />
-              <p class="font-semibold text-slate-300">MongoDB</p>
-            </div>
-            <div
-              class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
-              data-skill="70"
-            >
-              <div class="skill-progress-circle mb-4">
-                <svg width="100" height="100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#1e293b"
-                    stroke-width="8"
-                    fill="none"
-                  />
-                  <circle
-                    class="progress-ring"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                    stroke="#64ffda"
-                    stroke-width="8"
-                    fill="none"
-                    stroke-dasharray="283"
-                    stroke-dashoffset="283"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span class="skill-percentage">0%</span>
-              </div>
-              <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSDKn3vA2YUbXzN0ZC3gALWJ08gJN-Drl15w&s"
-                class="h-12 w-12 mb-2"
-                alt="Tailwind CSS"
-              />
-              <p class="font-semibold text-slate-300">Tailwind CSS</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- All Projects Section -->
-        <section id="projects" class="py-24 fade-in-section">
-          <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
-            <span class="text-accent">03.</span> Todos os Projetos
-          </h2>
-          <div class="w-24 h-1 bg-accent mx-auto mb-12"></div>
-          <div id="fundamentos" class="mb-20">
-            <h3 class="text-2xl font-bold text-slate-200 mb-8">Fundamentos</h3>
-            <div
-              id="fundamentos-container"
-              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-            ></div>
-          </div>
-          <div id="frontend" class="mb-20">
-            <h3 class="text-2xl font-bold text-slate-200 mb-8">Frontend</h3>
-            <div
-              id="frontend-container"
-              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-            ></div>
-          </div>
-          <div id="backend" class="mb-20">
-            <h3 class="text-2xl font-bold text-slate-200 mb-8">Backend</h3>
-            <div
-              id="backend-container"
-              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-            ></div>
-          </div>
-          <div id="python" class="mb-20">
-            <h3 class="text-2xl font-bold text-slate-200 mb-8">Python</h3>
-            <div
-              id="python-container"
-              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-            ></div>
-          </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="py-24 text-center fade-in-section">
-          <h2 class="text-2xl font-bold mb-2 text-slate-100">
-            <span class="text-accent">04.</span> Qual o próximo passo?
-          </h2>
-          <h3 class="text-4xl md:text-5xl font-bold text-slate-200 mb-4">
-            Entre em Contato
-          </h3>
-          <p class="max-w-xl mx-auto text-slate-400 mb-8">
-            Estou sempre aberto a novas oportunidades e colaborações. Se você
-            tem um projeto em mente, uma vaga interessante ou apenas quer dizer
-            oi, minha caixa de entrada está sempre aberta.
-          </p>
-          <a
-            href="mailto:flavioleandrovasco@gmail.com"
-            class="bg-accent text-slate-900 font-bold py-4 px-10 rounded-md hover:bg-opacity-80 transition-all duration-300 text-lg"
-            >Diga Olá!</a
-          >
-        </section>
-      </main>
+      </nav>
     </div>
+  </header>
 
-    <!-- Main Projects Page (Hidden by default) -->
-    <div id="main-projects-page" class="hidden">
-      <main class="container mx-auto px-6">
-        <section class="py-24 min-h-screen">
-          <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
-            <span class="text-accent">★</span> Projetos Principais
+  <div id="main-content">
+    <main class="container mx-auto px-6">
+      <!-- Hero Section -->
+      <section id="home" class="min-h-screen flex flex-col justify-center items-start">
+        <div class="max-w-4xl">
+          <p class="text-accent text-lg mb-4">Olá, meu nome é</p>
+          <h1 class="text-4xl sm:text-6xl md:text-7xl font-bold text-slate-100 mt-16">
+            Flávio Félix
+          </h1>
+          <div class="w-24 h-1 bg-accent rounded-full mt-4 mb-2"></div>
+          <h2 class="text-3xl sm:text-5xl md:text-6xl font-bold text-slate-400 mt-2">
+            Eu construo para a
+            <span id="typing-text" class="text-accent typing-cursor"></span>
           </h2>
-          <p class="text-center text-slate-400 mb-12">
-            Uma seleção dos meus trabalhos mais significativos.
+          <p class="mt-6 max-w-2xl text-lg text-slate-400">
+            Sou um desenvolvedor apaixonado por criar soluções digitais
+            inovadoras e experiências de usuário memoráveis. Especializado em
+            tecnologias modernas para construir aplicações web robustas e
+            escaláveis.
           </p>
-          <div
-            id="main-projects-container"
-            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-          >
-            <!-- Featured projects will be injected here -->
-          </div>
-        </section>
-      </main>
-    </div>
-
-    <!-- Footer -->
-    <footer class="py-6">
-      <div class="container mx-auto px-6 text-slate-400">
-        <div class="flex flex-col md:flex-row justify-between items-center">
-          <div class="text-center mb-4 md:mb-0">
-            <div class="flex justify-center space-x-6 mb-4">
-              <a
-                href="https://github.com/fau-33"
-                target="_blank"
-                class="hover:text-accent transition-colors"
-                ><i data-lucide="github" class="w-6 h-6"></i
-              ></a>
-              <a
-                href="https://linkedin.com/in/flavio-felix"
-                target="_blank"
-                class="hover:text-accent transition-colors"
-                ><i data-lucide="linkedin" class="w-6 h-6"></i
-              ></a>
-            </div>
-            <p>Desenvolvido por Flávio Félix</p>
-            <p class="text-sm">Design inspirado em Brittany Chiang</p>
-          </div>
-          <div
-            class="flex items-center space-x-2 hover:text-accent transition-colors"
-          >
-            <a
-              href="https://wa.me/5571992068034"
-              target="_blank"
-              class="flex items-center space-x-2 hover:text-accent transition-colors"
-              title="Entre em contato via WhatsApp"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                class="w-6 h-6"
-              >
-                <path
-                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
-                />
-              </svg>
-              <span class="text-sm font-medium">(71) 99206-8034</span>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#projects"
+              class="bg-accent text-slate-900 font-bold py-3 px-8 rounded-md hover:bg-opacity-80 transition-all duration-300">
+              Veja meus projetos
+            </a>
+            <a href="./curriculo/seu_cv.pdf" download="CV_Flavio_Felix.pdf"
+              class="border border-accent text-accent font-bold py-3 px-8 rounded-md hover:bg-accent hover:text-slate-900 transition-all duration-300">
+              Download CV
             </a>
           </div>
         </div>
-      </div>
-    </footer>
+        <section id="featured-carousel" class="w-full mt-14">
+          <div class="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 shadow-xl overflow-hidden relative">
+            <div class="flex justify-between items-center mb-6">
+              <div>
+                <p class="text-accent text-sm uppercase tracking-widest">
+                  Projetos Principais
+                </p>
+                <h3 class="text-2xl md:text-3xl font-semibold text-slate-100">
+                  Destaques em Construção
+                </h3>
+              </div>
+              <div class="hidden sm:flex gap-3">
+                <button id="carousel-prev"
+                  class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
+                  aria-label="Projeto anterior">
+                  <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button id="carousel-next"
+                  class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
+                  aria-label="Próximo projeto">
+                  <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+              </div>
+            </div>
+            <div class="relative">
+              <div id="carousel-track" class="flex transition-transform duration-500 ease-out">
+                <!-- Slides injected via JS -->
+              </div>
+              <div class="sm:hidden flex justify-end gap-3 mt-4">
+                <button id="carousel-prev-mobile"
+                  class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
+                  aria-label="Projeto anterior">
+                  <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button id="carousel-next-mobile"
+                  class="carousel-btn border border-slate-700 text-accent hover:bg-accent hover:text-slate-900 transition-colors rounded-full p-2"
+                  aria-label="Próximo projeto">
+                  <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+              </div>
+            </div>
+            <div id="carousel-indicators" class="flex justify-center gap-3 mt-6" aria-label="Indicadores do carrossel">
+            </div>
+          </div>
+        </section>
+      </section>
 
-    <!-- Scripts -->
-    <script src="js/projects-data.js"></script>
-    <script src="js/main.js"></script>
-  </body>
+      <!-- About Section -->
+      <section id="about" class="py-24 fade-in-section">
+        <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
+          <span class="text-accent">01.</span> Sobre Mim
+        </h2>
+        <div class="w-24 h-1 bg-accent mx-auto mb-12"></div>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-12 items-center">
+          <div class="md:col-span-3 text-lg text-slate-400 space-y-4">
+            <p>
+              Olá! Sou Flávio, um entusiasta da tecnologia com um forte foco
+              em desenvolvimento Full Stack. Minha jornada na programação
+              começou com um simples "Hello, World!" e desde então, tenho me
+              dedicado a aprender e dominar as ferramentas que moldam a web
+              moderna, do Frontend ao Backend.
+            </p>
+            <p>
+              Acredito que a melhor forma de aprender é construindo. Por isso,
+              estou sempre envolvido em novos projetos, seja para aprimorar
+              minhas habilidades ou para transformar ideias em realidade.
+              Tenho experiência em todo o ciclo de vida do desenvolvimento de
+              software, desde o conceito inicial até o deploy em produção.
+            </p>
+          </div>
+          <div class="md:col-span-2 flex justify-center">
+            <div class="w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden relative group">
+              <img src="https://avatars.githubusercontent.com/u/42551220?v=4" alt="Foto de Flávio Félix"
+                class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-accent opacity-0 group-hover:opacity-30 transition-opacity duration-300">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="py-24 fade-in-section">
+        <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
+          <span class="text-accent">02.</span> Habilidades
+        </h2>
+        <div class="w-24 h-1 bg-accent mx-auto mb-12"></div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 text-center">
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="90">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              class="h-12 w-12 rounded mb-2" />
+            <p class="font-semibold text-slate-300">JavaScript</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="85">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">React</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="80">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">Node.js</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="75">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">Python</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="70">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">Docker</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="85">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">MySQL</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="95">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">HTML5</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="90">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">CSS3</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="65">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg" class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">Java</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="85">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">Git</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="45">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">Ruby</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="80">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">TypeScript</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="75">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+              class="h-12 w-12 mb-2" />
+            <p class="font-semibold text-slate-300">MongoDB</p>
+          </div>
+          <div
+            class="skill-card flex flex-col items-center p-4 bg-slate-800 rounded-lg hover:scale-105 transition-transform duration-300"
+            data-skill="70">
+            <div class="skill-progress-circle mb-4">
+              <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#1e293b" stroke-width="8" fill="none" />
+                <circle class="progress-ring" cx="50" cy="50" r="45" stroke="#64ffda" stroke-width="8" fill="none"
+                  stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" />
+              </svg>
+              <span class="skill-percentage">0%</span>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSDKn3vA2YUbXzN0ZC3gALWJ08gJN-Drl15w&s"
+              class="h-12 w-12 mb-2" alt="Tailwind CSS" />
+            <p class="font-semibold text-slate-300">Tailwind CSS</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- All Projects Section -->
+      <section id="projects" class="py-24 fade-in-section">
+        <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
+          <span class="text-accent">03.</span> Todos os Projetos
+        </h2>
+        <div class="w-24 h-1 bg-accent mx-auto mb-12"></div>
+        <div id="fundamentos" class="mb-20">
+          <h3 class="text-2xl font-bold text-slate-200 mb-8">Fundamentos</h3>
+          <div id="fundamentos-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </div>
+        <div id="frontend" class="mb-20">
+          <h3 class="text-2xl font-bold text-slate-200 mb-8">Frontend</h3>
+          <div id="frontend-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </div>
+        <div id="backend" class="mb-20">
+          <h3 class="text-2xl font-bold text-slate-200 mb-8">Backend</h3>
+          <div id="backend-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </div>
+        <div id="python" class="mb-20">
+          <h3 class="text-2xl font-bold text-slate-200 mb-8">Python</h3>
+          <div id="python-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-24 text-center fade-in-section">
+        <h2 class="text-2xl font-bold mb-2 text-slate-100">
+          <span class="text-accent">04.</span> Qual o próximo passo?
+        </h2>
+        <h3 class="text-4xl md:text-5xl font-bold text-slate-200 mb-4">
+          Entre em Contato
+        </h3>
+        <p class="max-w-xl mx-auto text-slate-400 mb-8">
+          Estou sempre aberto a novas oportunidades e colaborações. Se você
+          tem um projeto em mente, uma vaga interessante ou apenas quer dizer
+          oi, minha caixa de entrada está sempre aberta.
+        </p>
+        <a href="mailto:flavioleandrovasco@gmail.com"
+          class="bg-accent text-slate-900 font-bold py-4 px-10 rounded-md hover:bg-opacity-80 transition-all duration-300 text-lg">Diga
+          Olá!</a>
+      </section>
+    </main>
+  </div>
+
+  <!-- Main Projects Page (Hidden by default) -->
+  <div id="main-projects-page" class="hidden">
+    <main class="container mx-auto px-6">
+      <section class="py-24 min-h-screen">
+        <h2 class="text-3xl font-bold mb-2 text-center text-slate-100">
+          <span class="text-accent">★</span> Projetos Principais
+        </h2>
+        <p class="text-center text-slate-400 mb-12">
+          Uma seleção dos meus trabalhos mais significativos.
+        </p>
+        <div id="main-projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Featured projects will be injected here -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="py-6">
+    <div class="container mx-auto px-6 text-slate-400">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="text-center mb-4 md:mb-0">
+          <div class="flex justify-center space-x-6 mb-4">
+            <a href="https://github.com/fau-33" target="_blank" class="hover:text-accent transition-colors"><i
+                data-lucide="github" class="w-6 h-6"></i></a>
+            <a href="https://linkedin.com/in/flavio-felix" target="_blank"
+              class="hover:text-accent transition-colors"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+          </div>
+          <p>Desenvolvido por Flávio Félix</p>
+          <p class="text-sm">Design inspirado em Brittany Chiang</p>
+        </div>
+        <div class="flex items-center space-x-2 hover:text-accent transition-colors">
+          <a href="https://wa.me/5571992068034" target="_blank"
+            class="flex items-center space-x-2 hover:text-accent transition-colors"
+            title="Entre em contato via WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+            </svg>
+            <span class="text-sm font-medium">(71) 99206-8034</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
 </html>
