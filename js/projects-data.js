@@ -3,7 +3,7 @@ window.projects = {
     {
       title: "Projeto Zoo Functions",
       repoLink: "https://github.com/fau-33/inv_repo_zoo_functions",
-      liveLink: "https://seu-projeto.vercel.app",
+      liveLink: "#",
       description:
         "Implementação de diversas funções em JavaScript para gerenciar um zoológico, focando em lógica de programação e manipulação de dados.",
       imageUrl:
@@ -12,7 +12,7 @@ window.projects = {
     {
       title: "Projeto Arte com Pixels",
       repoLink: "https://github.com/fau-33/inv-report-arte-com-pixels",
-      liveLink: "https://seu-projeto.vercel.app",
+      liveLink: "#",
       description:
         "Uma aplicação web que permite ao usuário desenhar em uma grade de pixels, utilizando manipulação de DOM e eventos em JavaScript.",
       imageUrl:
@@ -57,6 +57,42 @@ window.projects = {
       imageUrl:
         "https://images.pexels.com/photos/139347/pexels-photo-139347.jpeg?auto=compress&cs=tinysrgb&w=600",
       isFeatured: true,
+    },
+    {
+      title: "Salário Express",
+      repoLink: "https://github.com/fau-33/salario",
+      liveLink: "#",
+      description:
+        "Calculadora de salário e descontos desenvolvida em JavaScript para praticar lógica e manipulação de formulários.",
+      imageUrl:
+        "https://images.pexels.com/photos/53621/calculator-calculation-insurance-finance-53621.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "LinkBio Neymar Jr",
+      repoLink: "https://github.com/fau-33/linkBio",
+      liveLink: "https://fau-33.github.io/linkBio/",
+      description:
+        "Clone de página de links para bio inspirado no Neymar Jr, utilizando HTML5 e CSS3 moderno.",
+      imageUrl:
+        "https://images.pexels.com/photos/1072179/pexels-photo-1072179.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "Biografia Profissional",
+      repoLink: "https://github.com/fau-33/biografia",
+      liveLink: "#",
+      description:
+        "Página de biografia dinâmica para apresentação pessoal e profissional, utilizando JavaScript e CSS3.",
+      imageUrl:
+        "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "Clínica Médica",
+      repoLink: "https://github.com/fau-33/clinica",
+      liveLink: "#",
+      description:
+        "Site institucional para clínica médica com agendamento fictício e apresentação de serviços.",
+      imageUrl:
+        "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=600",
     },
   ],
   frontend: [
@@ -123,7 +159,7 @@ window.projects = {
     {
       title: "Projeto Shopping Cart",
       repoLink: "https://github.com/fau-33/inv-front-project-shopping-cart",
-      liveLink: "https://seu-projeto.vercel.app",
+      liveLink: "#",
       description:
         "Interface de e-commerce funcional onde o usuário pode adicionar e remover itens de um carrinho, consumindo uma API para buscar produtos.",
       imageUrl:
@@ -133,7 +169,7 @@ window.projects = {
     {
       title: "Projeto Solar System",
       repoLink: "https://github.com/fau-33/inv-front-project-solar-system",
-      liveLink: "https://seu-projeto.vercel.app",
+      liveLink: "#",
       description:
         "Uma página web interativa que exibe os planetas do sistema solar, criada com React e focada na componentização e no gerenciamento de estado.",
       imageUrl:
@@ -142,7 +178,7 @@ window.projects = {
     {
       title: "Projeto Trybetunes",
       repoLink: "https://github.com/fau-33/inv-front-project-trybetunes",
-      liveLink: "https://seu-projeto.vercel.app",
+      liveLink: "#",
       description:
         "Um clone de aplicativo de música que consome a API do iTunes para pesquisar álbuns, exibir músicas e favoritar faixas, construído com React.",
       imageUrl:
@@ -152,11 +188,58 @@ window.projects = {
     {
       title: "Projeto Trybewallet",
       repoLink: "https://github.com/fau-33/inv-front-project-trybewallet",
-      liveLink: "https://seu-projeto.vercel.app",
+      liveLink: "#",
       description:
         "Uma carteira de controle de gastos com conversão de moedas, utilizando Redux para gerenciar o estado global da aplicação de forma centralizada.",
       imageUrl:
         "https://images.pexels.com/photos/4386467/pexels-photo-4386467.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "Barber Shop React",
+      repoLink: "https://github.com/fau-33/barber-shop-react",
+      liveLink: "https://barber-shop-react-fau.vercel.app/",
+      description:
+        "Aplicação React moderna para agendamento e informações de barbearia, com interface limpa e responsiva.",
+      imageUrl:
+        "https://images.pexels.com/photos/2061806/pexels-photo-2061806.jpeg?auto=compress&cs=tinysrgb&w=600",
+      isFeatured: true,
+    },
+    {
+      title: "Comprar E-commerce",
+      repoLink: "https://github.com/fau-33/comprar",
+      liveLink: "#",
+      description:
+        "Projeto de e-commerce desenvolvido com TypeScript e React, focado em boas práticas de desenvolvimento e tipagem forte.",
+      imageUrl:
+        "https://images.pexels.com/photos/34577/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=600",
+      isFeatured: true,
+    },
+    {
+      title: "Star Wars Wiki",
+      repoLink: "https://github.com/fau-33/star-wars",
+      liveLink: "#",
+      description:
+        "Enciclopédia interativa de Star Wars que consome a SWAPI para exibir informações sobre planetas, personagens e naves.",
+      imageUrl:
+        "https://images.pexels.com/photos/2449543/pexels-photo-2449543.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "VisionTec Solutions",
+      repoLink: "https://github.com/fau-33/visiontec",
+      liveLink: "#",
+      description:
+        "Landing page para empresa de tecnologia focada em soluções corporativas e inovação digital.",
+      imageUrl:
+        "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "FaturaMed System",
+      repoLink: "https://github.com/fau-33/faturaMed-",
+      liveLink: "#",
+      description:
+        "Sistema de gestão de faturamento médico simplificado para pequenas clínicas e consultórios.",
+      imageUrl:
+        "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=600",
     },
   ],
   backend: [
@@ -190,6 +273,15 @@ window.projects = {
         "https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=600",
       isFeatured: true,
     },
+    {
+      title: "Travel Agency API",
+      repoLink: "https://github.com/fau-33/travel",
+      liveLink: "#",
+      description:
+        "Reserva de viagens e gestão de destinos, com foco em persistência de dados e regras de negócio complexas.",
+      imageUrl:
+        "https://images.pexels.com/photos/1271619/pexels-photo-1271619.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
   ],
   python: [
     {
@@ -210,6 +302,16 @@ window.projects = {
         "Criação de um gerador de relatórios de inventário em Python que processa arquivos CSV, XML e JSON, aplicando os princípios de POO.",
       imageUrl:
         "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "Projeto Quiz Master",
+      repoLink: "https://github.com/fau-33/projeto-quiz",
+      liveLink: "#",
+      description:
+        "Aplicação interativa de Quiz desenvolvida em Python para testar conhecimentos de forma dinâmica.",
+      imageUrl:
+        "https://images.pexels.com/photos/7092344/pexels-photo-7092344.jpeg?auto=compress&cs=tinysrgb&w=600",
+      isFeatured: true,
     },
   ],
 };
