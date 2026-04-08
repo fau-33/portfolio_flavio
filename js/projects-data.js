@@ -1,4 +1,4 @@
-const projects = {
+window.projects = {
   fundamentos: [
     {
       title: "Projeto Zoo Functions",
