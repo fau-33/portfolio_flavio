@@ -45,7 +45,7 @@ window.projects = {
       description:
         "Landing page para barbearia com seções de serviços, sobre nós e contato, incluindo mapa interativo, desenvolvido com HTML5 e CSS3.",
       imageUrl:
-        "https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=600",
+        "img/barber_shop.png",
       isFeatured: true,
     },
     {
@@ -201,7 +201,7 @@ window.projects = {
       description:
         "Aplicação React moderna para agendamento e informações de barbearia, com interface limpa e responsiva.",
       imageUrl:
-        "https://images.pexels.com/photos/2061806/pexels-photo-2061806.jpeg?auto=compress&cs=tinysrgb&w=600",
+        "img/barber_shop.png",
       isFeatured: true,
     },
     {
@@ -281,6 +281,15 @@ window.projects = {
         "Reserva de viagens e gestão de destinos, com foco em persistência de dados e regras de negócio complexas.",
       imageUrl:
         "https://images.pexels.com/photos/1271619/pexels-photo-1271619.jpeg?auto=compress&cs=tinysrgb&w=600",
+    },
+    {
+      title: "Barbearia Prime CSS",
+      repoLink: "https://github.com/fau-33/barbearia-prime",
+      liveLink: "#",
+      description:
+        "Projeto focado em estilização avançada com CSS3, criando uma interface elegante e moderna para barbearias de alto padrão.",
+      imageUrl:
+        "img/barber_shop.png",
     },
   ],
   python: [
