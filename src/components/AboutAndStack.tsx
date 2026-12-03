@@ -1,28 +1,89 @@
-import { profile, skills, type Skill } from '../data/portfolio';
+import {
+  Cloud,
+  Cpu,
+  Globe,
+  Server,
+  ShieldCheck,
+  Triangle,
+  Workflow,
+  type LucideIcon,
+} from 'lucide-react';
+import { profile, skills, type Skill, type SkillIconKey } from '../data/portfolio';
 
 interface StackGroup {
   code: string;
   title: string;
   names: string[];
+  gridClass: string;
 }
+
+const iconMap: Record<SkillIconKey, LucideIcon> = {
+  cloud: Cloud,
+  server: Server,
+  triangle: Triangle,
+  globe: Globe,
+  workflow: Workflow,
+  shield: ShieldCheck,
+  cpu: Cpu,
+};
 
 const stackGroups: StackGroup[] = [
   {
     code: 'SYS.FE',
     title: 'Frontend & Interface',
     names: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Tailwind CSS'],
+    gridClass: 'grid-cols-2 sm:grid-cols-3',
   },
   {
     code: 'SYS.BE',
     title: 'Backend & Linguagens',
     names: ['Node.js', 'Python', 'Java', 'Ruby'],
+    gridClass: 'grid-cols-2 sm:grid-cols-4',
   },
   {
     code: 'SYS.DB',
-    title: 'Dados & Infraestrutura',
-    names: ['MySQL', 'MongoDB', 'Docker', 'Git'],
+    title: 'Dados & Versionamento',
+    names: ['MySQL', 'MongoDB', 'Git'],
+    gridClass: 'grid-cols-1 sm:grid-cols-3',
+  },
+  {
+    code: 'SYS.CLOUD',
+    title: 'Cloud, DevOps & IA',
+    names: [
+      'Docker',
+      'AWS',
+      'Oracle Cloud (OCI)',
+      'Vercel',
+      'Render',
+      'GitHub Actions',
+      'APIs REST & JWT',
+      'IA Generativa / Automação',
+    ],
+    gridClass: 'grid-cols-1 sm:grid-cols-2',
   },
 ];
+
+function SkillIcon({ skill }: { skill: Skill }) {
+  if (skill.iconUrl) {
+    return (
+      <img
+        src={skill.iconUrl}
+        alt=""
+        loading="lazy"
+        className="h-5 w-5 shrink-0 object-contain opacity-80 grayscale-[25%] transition-all duration-200 group-hover:opacity-100 group-hover:grayscale-0"
+      />
+    );
+  }
+
+  const Icon = skill.iconKey ? iconMap[skill.iconKey] : Cloud;
+  return (
+    <Icon
+      className="h-4 w-4 shrink-0 text-[#8A8F98] transition-colors duration-200 group-hover:text-[#E8A317]"
+      strokeWidth={1.6}
+      aria-hidden="true"
+    />
+  );
+}
 
 export default function AboutAndStack() {
   const skillByName = new Map<string, Skill>(skills.map((skill) => [skill.name, skill]));
@@ -94,14 +155,14 @@ export default function AboutAndStack() {
 
           {/* Right Technical Matrix Column */}
           <div className="lg:col-span-7" data-reveal="clip">
-            <div className="space-y-8">
+            <div className="space-y-6">
               {stackGroups.map((group) => {
                 const groupSkills = group.names
                   .map((name) => skillByName.get(name))
                   .filter((item): item is Skill => Boolean(item));
 
                 return (
-                  <div key={group.code} className="border border-white/[0.09] bg-[#121418]/70">
+                  <div key={group.code} className="border border-white/[0.09] bg-[#121418]">
                     <div className="flex items-center justify-between border-b border-white/[0.09] px-5 py-3">
                       <h3 className="font-display text-lg font-bold tracking-[-0.02em] text-[#F2F2F0]">
                         {group.title}
@@ -111,19 +172,14 @@ export default function AboutAndStack() {
                       </span>
                     </div>
 
-                    <ul className="grid grid-cols-2 divide-x divide-y divide-white/[0.07] sm:grid-cols-3">
+                    <ul className={`grid gap-px bg-white/[0.07] ${group.gridClass}`}>
                       {groupSkills.map((skill) => (
                         <li
                           key={skill.name}
-                          className="group flex items-center gap-3.5 px-5 py-4 transition-colors duration-200 hover:bg-[#171A20]"
+                          className="group flex items-center gap-3 bg-[#121418] px-4 py-3.5 transition-colors duration-200 hover:bg-[#171A20]"
                         >
-                          <img
-                            src={skill.iconUrl}
-                            alt=""
-                            loading="lazy"
-                            className="h-6 w-6 object-contain opacity-80 grayscale-[25%] transition-all duration-200 group-hover:opacity-100 group-hover:grayscale-0"
-                          />
-                          <span className="font-mono text-xs tracking-[0.04em] text-[#D8DCE3] transition-colors group-hover:text-[#F2F2F0]">
+                          <SkillIcon skill={skill} />
+                          <span className="font-mono text-xs tracking-[0.03em] text-[#D8DCE3] transition-colors group-hover:text-[#F2F2F0]">
                             {skill.name}
                           </span>
                         </li>

@@ -10,10 +10,20 @@ export interface SocialLinks {
   email: string;
 }
 
+export type SkillIconKey =
+  | 'cloud'
+  | 'server'
+  | 'triangle'
+  | 'globe'
+  | 'workflow'
+  | 'shield'
+  | 'cpu';
+
 export interface Skill {
   name: string;
-  level: number;
-  iconUrl: string;
+  level?: number;
+  iconUrl?: string;
+  iconKey?: SkillIconKey;
 }
 
 export interface Project {
@@ -148,6 +158,34 @@ export const skills: Skill[] = [
     name: 'Tailwind CSS',
     level: 70,
     iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSDKn3vA2YUbXzN0ZC3gALWJ08gJN-Drl15w&s',
+  },
+  {
+    name: 'AWS',
+    iconKey: 'cloud',
+  },
+  {
+    name: 'Oracle Cloud (OCI)',
+    iconKey: 'server',
+  },
+  {
+    name: 'Vercel',
+    iconKey: 'triangle',
+  },
+  {
+    name: 'Render',
+    iconKey: 'globe',
+  },
+  {
+    name: 'GitHub Actions',
+    iconKey: 'workflow',
+  },
+  {
+    name: 'APIs REST & JWT',
+    iconKey: 'shield',
+  },
+  {
+    name: 'IA Generativa / Automação',
+    iconKey: 'cpu',
   },
 ];
 
