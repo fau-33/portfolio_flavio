@@ -230,7 +230,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Site institucional sobre a cidade histórica de Paraty, apresentando informações sobre a cidade, pontos turísticos, galeria de fotos e modo escuro, desenvolvido com HTML5, CSS3 e JavaScript.',
       imageUrl:
         '/projects/visite-paraty.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'numero-aleatorio',
@@ -242,7 +242,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Aplicação React/Next.js para gerar números aleatórios com gerenciamento de estado usando Hooks (useState, useContext) e Context API para alternância de tema Dark/Light Mode.',
       imageUrl:
         '/projects/numero-aleatorio.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'barbearia-classic',
@@ -253,7 +253,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       description:
         'Landing page para barbearia com seções de serviços, sobre nós e contato, incluindo mapa interativo, desenvolvido com HTML5 e CSS3.',
       imageUrl: '/projects/barbearia-classic.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'elevator-control',
@@ -265,7 +265,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Simulador interativo de elevador desenvolvido com HTML, CSS e JavaScript, exibindo painéis de controle e lógica de movimentação entre andares.',
       imageUrl:
         '/projects/elevator-control.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'salario-express',
@@ -314,6 +314,54 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
   ],
   frontend: [
     {
+      id: 'cardapio-digital-buteco',
+      title: 'Buteco do Papá — Cardápio Digital',
+      category: 'frontend',
+      repoLink: 'https://github.com/fau-33/cardapio-digital-buteco',
+      liveLink: 'https://cardapio-buteco-papa.vercel.app',
+      description:
+        'Sistema full-stack em produção com cardápio mobile-first e painel administrativo em tempo real. Construído em Next.js, React e TypeScript integrados a API REST em NestJS (Node.js), Drizzle ORM, PostgreSQL (Neon), autenticação JWT + Google OAuth 2.0, processamento de imagens (Sharp + Cloudinary) e gerador de QR Code.',
+      imageUrl:
+        '/projects/cardapio-digital-buteco.jpg',
+      isFeatured: true,
+    },
+    {
+      id: 'broadcast-app',
+      title: 'Broadcast SaaS App',
+      category: 'frontend',
+      repoLink: 'https://github.com/fau-33/broadcast-app',
+      liveLink: 'https://broadcast-app-a33bc.web.app',
+      description:
+        'Plataforma SaaS multi-tenant para gestão de conexões WhatsApp, diretório de contatos e agendamento de campanhas de disparo. Desenvolvida com React, TypeScript, Vite, Tailwind CSS e Firebase (Authentication e Firestore com isolamento estrito por cliente via Security Rules).',
+      imageUrl:
+        '/projects/broadcast-app.jpg',
+      isFeatured: true,
+    },
+    {
+      id: 'horizonte-prime',
+      title: 'Horizonte Prime',
+      category: 'frontend',
+      repoLink: 'https://github.com/fau-33/horizonte',
+      liveLink: 'https://horizonte-nu.vercel.app',
+      description:
+        'Aplicação web para catálogo e reserva de passeios turísticos pelo Brasil, estruturada com React, TypeScript, Vite, Tailwind CSS e persistência em Supabase.',
+      imageUrl:
+        '/projects/horizonte-prime.jpg',
+      isFeatured: false,
+    },
+    {
+      id: 'e-games-catalog',
+      title: 'E-Games Catalog',
+      category: 'frontend',
+      repoLink: 'https://github.com/fau-33/projeto-jogos',
+      liveLink: 'https://projeto-jogos-eta.vercel.app',
+      description:
+        'Catálogo interativo de jogos com filtros combinados por plataforma e busca em tempo real, desenvolvido com Next.js, React, TypeScript e CSS Modules.',
+      imageUrl:
+        '/projects/e-games-catalog.jpg',
+      isFeatured: false,
+    },
+    {
       id: 'pet-boutique',
       title: 'Pet Boutique',
       category: 'frontend',
@@ -323,7 +371,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'E-commerce completo para uma boutique de pets, com interface moderna e funcionalidades de carrinho de compras, desenvolvido com tecnologias web modernas.',
       imageUrl:
         '/projects/pet-boutique.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'provedor-de-hospedagem',
@@ -335,7 +383,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Plataforma web para provedor de serviços de hospedagem, apresentando planos, recursos e funcionalidades de forma clara e profissional.',
       imageUrl:
         '/projects/provedor-de-hospedagem.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'manhattan-coffee-house',
@@ -347,7 +395,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Site institucional para cafeteria, apresentando informações sobre o café gourmet, horários de funcionamento e contatos, com design elegante e responsivo.',
       imageUrl:
         '/projects/manhattan-coffee-house.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'pousada-secreta',
@@ -359,7 +407,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Site institucional para pousada em Angra dos Reis, com apresentação de quartos, serviços, localização e informações de reserva, desenvolvido com HTML5, CSS3 e JavaScript.',
       imageUrl:
         '/projects/pousada-secreta.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'otica-vida',
@@ -371,7 +419,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Site moderno e responsivo para ótica desenvolvido com React e CSS Modules, apresentando catálogo de produtos, informações institucionais e seção de contato com design profissional.',
       imageUrl:
         '/projects/otica-vida.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'gelateria-artesanal',
@@ -383,7 +431,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Website para gelateria artesanal desenvolvido com Next.js e React, apresentando sabores, eventos e informações sobre a empresa, com design moderno e responsivo.',
       imageUrl:
         '/projects/gelateria-artesanal.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'shopping-cart',
@@ -394,7 +442,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Interface de e-commerce funcional onde o usuário pode adicionar e remover itens de um carrinho, consumindo uma API para buscar produtos.',
       imageUrl:
         '/projects/shopping-cart.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'solar-system',
@@ -416,7 +464,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Um clone de aplicativo de música que consome a API do iTunes para pesquisar álbuns, exibir músicas e favoritar faixas, construído com React.',
       imageUrl:
         '/projects/trybetunes.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'trybewallet',
@@ -437,7 +485,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       description:
         'Aplicação React moderna para agendamento e informações de barbearia, com interface limpa e responsiva.',
       imageUrl: '/projects/barber-shop-react.jpg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'comprar-ecommerce',
@@ -448,7 +496,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Projeto de e-commerce desenvolvido com TypeScript e React, focado em boas práticas de desenvolvimento e tipagem forte.',
       imageUrl:
         '/projects/comprar-ecommerce.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'star-wars-wiki',
@@ -486,6 +534,40 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
   ],
   backend: [
     {
+      id: 'form-builder-desafio',
+      title: 'Form Builder Multi-Tenant',
+      category: 'backend',
+      repoLink: 'https://github.com/fau-33/form-builder-desafio',
+      liveLink: 'https://form-builder-web-l87u.onrender.com',
+      description:
+        'Plataforma full-stack multi-tenant para criação, publicação e coleta de formulários dinâmicos. API REST em Go 1.22+, GORM, PostgreSQL, JWT, Google OAuth 2.0, documentação OpenAPI 3.0 (Swagger) e Docker multi-stage, conectada a painel em React, TypeScript, Material UI e TanStack Query.',
+      imageUrl:
+        '/projects/form-builder-desafio.jpg',
+      isFeatured: true,
+    },
+    {
+      id: 'predictflow-ai',
+      title: 'PredictFlow AI',
+      category: 'backend',
+      repoLink: 'https://github.com/fau-33/-predictflow_ai',
+      description:
+        'Micro SaaS full-stack de automação de marketing com análise preditiva de campanhas por IA e recomendações automatizadas. Estruturado em TypeScript, React, Node.js, Express, tRPC, Drizzle ORM, MySQL, Zod e armazenamento em AWS S3.',
+      imageUrl:
+        '/projects/predictflow-ai.svg',
+      isFeatured: true,
+    },
+    {
+      id: 'spotmusic',
+      title: 'Spotmusic — Gestão de Playlists',
+      category: 'backend',
+      repoLink: 'https://github.com/fau-33/spotmusic',
+      description:
+        'Aplicação full-stack para gestão de playlists e músicas com mapeamento relacional One-to-Many e validação de domínio, desenvolvida em Java 17, Spring Boot 3, Spring Data JPA/Hibernate, MySQL, Thymeleaf, Bootstrap 5 e Docker.',
+      imageUrl:
+        '/projects/spotmusic.svg',
+      isFeatured: false,
+    },
+    {
       id: 'blogs-api',
       title: 'Projeto Blogs API',
       category: 'backend',
@@ -494,7 +576,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'API RESTful completa para um blog, com autenticação de usuários (JWT), criação de posts e gerenciamento de categorias usando Sequelize.',
       imageUrl:
         '/projects/blogs-api.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'store-manager',
@@ -516,7 +598,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Uma API RESTful para um site informativo sobre um campeonato de futebol, com placares e classificações, utilizando TypeScript e Sequelize.',
       imageUrl:
         '/projects/trybe-futebol-clube.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'travel-agency-api',
@@ -542,6 +624,40 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
   ],
   python: [
     {
+      id: 'grantbridge-ai',
+      title: 'GrantBridge AI',
+      category: 'python',
+      repoLink: 'https://github.com/fau-33/grantbridge-ai',
+      liveLink: 'https://grantbridge-ai-theta.vercel.app',
+      description:
+        'Plataforma full-stack com IA Generativa (Hack Brasil 2026) que conecta ONGs e cooperativas ambientais brasileiras a fundos climáticos internacionais. Combina Next.js, React e TypeScript com API REST em Python/FastAPI, Neon PostgreSQL, raspagem ao vivo (Firecrawl v2) e Google Gemini 2.5 Flash para cálculo de Match Score e geração de Project Concept Notes.',
+      imageUrl:
+        '/projects/grantbridge-ai.jpg',
+      isFeatured: true,
+    },
+    {
+      id: 'emporium-the-music-project',
+      title: 'Empório da Música AI',
+      category: 'python',
+      repoLink: 'https://github.com/fau-33/emporium-the-music-project',
+      description:
+        'E-commerce full-stack com assistente de atendimento em português baseado em IA Generativa. Une storefront React e TypeScript a API REST em Python/FastAPI, Pandas, pypdf e Google Gemini (google-genai) com respostas contextualizadas em catálogo CSV, pedidos e políticas da loja em PDF.',
+      imageUrl:
+        '/projects/emporium-the-music-project.svg',
+      isFeatured: true,
+    },
+    {
+      id: 'sistema-gestao-pessoas-django',
+      title: 'Sistema de Gestão de Pessoas',
+      category: 'python',
+      repoLink: 'https://github.com/fau-33/sistema-gestao-pessoas-django',
+      description:
+        'Aplicação web CRUD em Python 3 e Django estruturada em arquitetura MTV, com ModelForm, proteção CSRF nativa, ORM SQLite3 e interface responsiva em Bootstrap 5.',
+      imageUrl:
+        '/projects/sistema-gestao-pessoas-django.svg',
+      isFeatured: false,
+    },
+    {
       id: 'project-algorithms',
       title: 'Project Algorithms',
       category: 'python',
@@ -550,7 +666,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Implementação de algoritmos clássicos em Python para resolver problemas de ordenação e busca, analisando sua complexidade e eficiência.',
       imageUrl:
         '/projects/project-algorithms.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
     {
       id: 'inventory-report',
@@ -572,16 +688,31 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
         'Aplicação interativa de Quiz desenvolvida em Python para testar conhecimentos de forma dinâmica.',
       imageUrl:
         '/projects/quiz-master.svg',
-      isFeatured: true,
+      isFeatured: false,
     },
   ],
 };
 
 export const allProjects: Project[] = [
-  ...projectsByCategory.fundamentos,
   ...projectsByCategory.frontend,
   ...projectsByCategory.backend,
   ...projectsByCategory.python,
+  ...projectsByCategory.fundamentos,
 ];
 
-export const featuredProjects: Project[] = allProjects.filter((p) => p.isFeatured);
+const featuredPriorityOrder = [
+  'cardapio-digital-buteco',
+  'grantbridge-ai',
+  'form-builder-desafio',
+  'broadcast-app',
+  'emporium-the-music-project',
+  'predictflow-ai',
+];
+
+export const featuredProjects: Project[] = allProjects
+  .filter((p) => p.isFeatured)
+  .sort((a, b) => {
+    const idxA = featuredPriorityOrder.indexOf(a.id);
+    const idxB = featuredPriorityOrder.indexOf(b.id);
+    return (idxA === -1 ? 999 : idxA) - (idxB === -1 ? 999 : idxB);
+  });
