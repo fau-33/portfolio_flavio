@@ -1,110 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Flávio Félix — Portfólio 3D">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
   <defs>
-    <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(242,242,240,0.045)" stroke-width="1" />
     </pattern>
-
-    <radialGradient id="amber-ambient" cx="82%" cy="50%" r="34%">
-      <stop offset="0%" stop-color="#E8A317" stop-opacity="0.16" />
-      <stop offset="55%" stop-color="#E8A317" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#0B0C0E" stop-opacity="0" />
-    </radialGradient>
-
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8A317" stop-opacity="1" />
-      <stop offset="65%" stop-color="#E8A317" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#F2F2F0" stop-opacity="0.06" />
+    <linearGradient id="amberLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8A317" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#E8A317" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#E8A317" stop-opacity="0" />
     </linearGradient>
-
-    <linearGradient id="prism-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F2F2F0" stop-opacity="0.7" />
-      <stop offset="50%" stop-color="#E8A317" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#F2F2F0" stop-opacity="0.25" />
+    <linearGradient id="prismFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A1D24" />
+      <stop offset="100%" stop-color="#0E1014" />
     </linearGradient>
   </defs>
 
-  <!-- Base canvas & grid -->
+  <!-- Base monochrome background -->
   <rect width="1280" height="320" fill="#0B0C0E" />
-  <rect width="1280" height="320" fill="url(#tech-grid)" />
-  <rect width="1280" height="320" fill="url(#amber-ambient)" />
+  <rect width="1280" height="320" fill="url(#techGrid)" />
 
-  <!-- Outer architectural border -->
-  <rect x="20" y="20" width="1240" height="280" fill="none" stroke="rgba(242,242,240,0.10)" stroke-width="1" />
+  <!-- Outer architectural hairline -->
+  <rect x="24" y="24" width="1232" height="272" fill="none" stroke="rgba(242,242,240,0.10)" stroke-width="1" />
 
-  <!-- Corner registration brackets -->
-  <path d="M20 42 V20 H42" fill="none" stroke="#E8A317" stroke-width="2" />
-  <path d="M1238 20 H1260 V42" fill="none" stroke="rgba(242,242,240,0.35)" stroke-width="2" />
-  <path d="M20 278 V300 H42" fill="none" stroke="rgba(242,242,240,0.35)" stroke-width="2" />
-  <path d="M1238 300 H1260 V278" fill="none" stroke="#E8A317" stroke-width="2" />
+  <!-- Precision corner brackets -->
+  <path d="M24 48 V24 H48" fill="none" stroke="#E8A317" stroke-width="2" />
+  <path d="M1232 24 H1256 V48" fill="none" stroke="rgba(242,242,240,0.35)" stroke-width="2" />
+  <path d="M24 272 V296 H48" fill="none" stroke="rgba(242,242,240,0.35)" stroke-width="2" />
+  <path d="M1232 296 H1256 V272" fill="none" stroke="#E8A317" stroke-width="2" />
 
-  <!-- Top hairline & telemetry -->
-  <line x1="20" y1="68" x2="1260" y2="68" stroke="rgba(242,242,240,0.08)" />
-  <rect x="52" y="39" width="8" height="8" fill="#E8A317" />
-  <text x="72" y="47" fill="#8A8F98" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12" letter-spacing="2.2">SYS.PORTFOLIO // STUDIO EDITION</text>
+  <!-- Top telemetry rule -->
+  <line x1="24" y1="68" x2="1256" y2="68" stroke="rgba(242,242,240,0.08)" stroke-width="1" />
+  <rect x="56" y="42" width="8" height="8" fill="#E8A317" />
+  <text x="74" y="50" fill="#E8A317" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12" letter-spacing="2.2">SYS.00 // ARCHITECTURE &amp; 3D SHOWCASE</text>
+  <text x="1224" y="50" text-anchor="end" fill="#8A8F98" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12" letter-spacing="1.6">SALVADOR, BR • 12.97°S 38.50°W</text>
 
-  <!-- Top-right discrete status pills -->
-  <g transform="translate(888, 30)">
-    <rect x="0" y="0" width="142" height="26" fill="#121418" stroke="rgba(242,242,240,0.14)" />
-    <circle cx="14" cy="13" r="3.5" fill="#E8A317" />
-    <text x="26" y="17" fill="#F2F2F0" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.2">LIVE // VERCEL</text>
-  </g>
-  <g transform="translate(1042, 30)">
-    <rect x="0" y="0" width="186" height="26" fill="#121418" stroke="rgba(232,163,23,0.45)" />
-    <text x="93" y="17" text-anchor="middle" fill="#E8A317" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.2">v2.0 • 33 PROJETOS</text>
-  </g>
+  <!-- Vertical architectural split -->
+  <line x1="910" y1="68" x2="910" y2="296" stroke="rgba(242,242,240,0.08)" stroke-width="1" />
 
-  <!-- Futuristic geometric wireframe sculpture motif (right side) -->
-  <g transform="translate(1045, 184)">
-    <!-- Outer orbital ellipses -->
-    <ellipse cx="0" cy="0" rx="132" ry="42" fill="none" stroke="rgba(242,242,240,0.14)" stroke-width="1" transform="rotate(-18)" />
-    <ellipse cx="0" cy="0" rx="116" ry="34" fill="none" stroke="#E8A317" stroke-opacity="0.55" stroke-width="1.2" transform="rotate(24)" />
-    <circle cx="0" cy="0" r="82" fill="none" stroke="rgba(242,242,240,0.09)" stroke-dasharray="4 5" />
-
-    <!-- Axis crosshairs -->
-    <line x1="-110" y1="0" x2="110" y2="0" stroke="rgba(242,242,240,0.08)" />
-    <line x1="0" y1="-92" x2="0" y2="92" stroke="rgba(242,242,240,0.08)" />
-
-    <!-- Outer faceted hexagon / icosahedron silhouette -->
-    <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="#121418" fill-opacity="0.72" stroke="url(#prism-stroke)" stroke-width="1.6" />
-    <!-- Inner facets -->
-    <polygon points="0,-68 34,0 0,68 -34,0" fill="none" stroke="rgba(242,242,240,0.32)" stroke-width="1" />
-    <line x1="-59" y1="-34" x2="34" y2="0" stroke="rgba(242,242,240,0.18)" />
-    <line x1="59" y1="-34" x2="-34" y2="0" stroke="rgba(242,242,240,0.18)" />
-    <line x1="-59" y1="34" x2="34" y2="0" stroke="rgba(242,242,240,0.18)" />
-    <line x1="59" y1="34" x2="-34" y2="0" stroke="rgba(242,242,240,0.18)" />
-
-    <!-- Core metallic octahedron -->
-    <polygon points="0,-26 24,0 0,26 -24,0" fill="#171A20" stroke="#E8A317" stroke-width="1.5" />
-    <circle cx="0" cy="0" r="4" fill="#E8A317" />
-
-    <!-- Orbital nodes -->
-    <circle cx="105" cy="-34" r="3" fill="#E8A317" />
-    <circle cx="-102" cy="36" r="2.5" fill="#F2F2F0" fill-opacity="0.65" />
+  <!-- Right futuristic geometric wireframe motif -->
+  <g transform="translate(1082, 182)">
+    <!-- Outer orbital rings -->
+    <ellipse cx="0" cy="0" rx="118" ry="44" fill="none" stroke="rgba(242,242,240,0.14)" stroke-width="1" transform="rotate(-18)" />
+    <ellipse cx="0" cy="0" rx="92" ry="34" fill="none" stroke="#E8A317" stroke-opacity="0.45" stroke-width="1.2" transform="rotate(24)" />
+    <!-- Precision geometric octahedron / prism -->
+    <polygon points="0,-74 62,-16 0,74 -62,-16" fill="url(#prismFill)" stroke="rgba(242,242,240,0.45)" stroke-width="1.2" />
+    <polygon points="0,-74 62,-16 0,10" fill="rgba(232,163,23,0.10)" stroke="#E8A317" stroke-opacity="0.7" stroke-width="1" />
+    <line x1="0" y1="-74" x2="0" y2="74" stroke="rgba(242,242,240,0.22)" stroke-width="1" stroke-dasharray="3 3" />
+    <line x1="-62" y1="-16" x2="62" y2="-16" stroke="rgba(242,242,240,0.22)" stroke-width="1" />
+    <circle cx="0" cy="10" r="3.5" fill="#E8A317" />
+    <circle cx="62" cy="-16" r="2.5" fill="#F2F2F0" />
+    <circle cx="-62" cy="-16" r="2.5" fill="#F2F2F0" />
   </g>
 
-  <!-- Vertical divider -->
-  <line x1="860" y1="68" x2="860" y2="300" stroke="rgba(242,242,240,0.07)" />
+  <!-- Main headline block -->
+  <text x="56" y="138" fill="#F2F2F0" font-family="'Syne', 'Segoe UI', sans-serif" font-weight="800" font-size="44" letter-spacing="-1.6">FLÁVIO FÉLIX <tspan fill="#E8A317">//</tspan> PORTFÓLIO 3D</text>
+  <rect x="56" y="156" width="520" height="1.5" fill="url(#amberLine)" />
+  <text x="56" y="190" fill="#A1A7B3" font-family="'DM Sans', 'Segoe UI', sans-serif" font-weight="500" font-size="18.5" letter-spacing="0.2">Full Stack Engineering • React Three Fiber • Cloud (OCI/AWS) &amp; IA</text>
 
-  <!-- Main headline & subtitle -->
-  <text x="52" y="156" fill="#F2F2F0" font-family="'Syne', 'Segoe UI', sans-serif" font-weight="800" font-size="48" letter-spacing="-1.6">FLÁVIO FÉLIX <tspan fill="#E8A317">//</tspan> PORTFÓLIO 3D</text>
-  <rect x="52" y="176" width="540" height="2" fill="url(#accent-line)" />
-  <text x="52" y="212" fill="#B8BDC6" font-family="'DM Sans', 'Segoe UI', sans-serif" font-weight="500" font-size="20" letter-spacing="0.2">Engenharia Full Stack  •  React Three Fiber  •  Cloud &amp; IA</text>
+  <!-- Status tags -->
+  <g transform="translate(56, 224)">
+    <rect x="0" y="0" width="144" height="32" fill="#121418" stroke="rgba(242,242,240,0.16)" stroke-width="1" />
+    <rect x="12" y="12" width="7" height="7" fill="#E8A317" />
+    <text x="28" y="21" fill="#F2F2F0" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12.5" font-weight="600" letter-spacing="1.4">43 PROJETOS</text>
+  </g>
 
-  <!-- Bottom technical pills -->
-  <g transform="translate(52, 240)">
-    <rect x="0" y="0" width="110" height="28" fill="#121418" stroke="rgba(242,242,240,0.14)" />
-    <text x="55" y="18" text-anchor="middle" fill="#D8DCE3" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.1">REACT 19</text>
+  <g transform="translate(214, 224)">
+    <rect x="0" y="0" width="176" height="32" fill="#121418" stroke="#E8A317" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="16" cy="16" r="3.5" fill="#00D084" />
+    <text x="30" y="21" fill="#E8A317" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12.5" font-weight="600" letter-spacing="1.4">ONLINE NA VERCEL</text>
+  </g>
 
-    <rect x="122" y="0" width="128" height="28" fill="#121418" stroke="rgba(242,242,240,0.14)" />
-    <text x="186" y="18" text-anchor="middle" fill="#D8DCE3" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.1">TYPESCRIPT</text>
-
-    <rect x="262" y="0" width="128" height="28" fill="#121418" stroke="rgba(242,242,240,0.14)" />
-    <text x="326" y="18" text-anchor="middle" fill="#D8DCE3" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.1">THREE.JS / R3F</text>
-
-    <rect x="402" y="0" width="140" height="28" fill="#121418" stroke="rgba(242,242,240,0.14)" />
-    <text x="472" y="18" text-anchor="middle" fill="#D8DCE3" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.1">GSAP + LENIS</text>
-
-    <rect x="554" y="0" width="166" height="28" fill="#121418" stroke="rgba(232,163,23,0.45)" />
-    <text x="637" y="18" text-anchor="middle" fill="#E8A317" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" letter-spacing="1.1">CLOUD • DEVOPS • IA</text>
+  <g transform="translate(404, 224)">
+    <rect x="0" y="0" width="218" height="32" fill="#121418" stroke="rgba(242,242,240,0.14)" stroke-width="1" />
+    <text x="16" y="21" fill="#8A8F98" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12" letter-spacing="1.3">TOP 6 FULL-STACK &amp; IA</text>
   </g>
 </svg>
