@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(242,242,240,0.045)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="800" fill="#0B0C0E" />
+  <rect width="1280" height="800" fill="url(#grid)" />
+
+  <!-- Outer architectural frame -->
+  <rect x="44" y="44" width="1192" height="712" fill="none" stroke="rgba(242,242,240,0.10)" stroke-width="1" />
+
+  <!-- Corner brackets -->
+  <path d="M44 70 V44 H70" fill="none" stroke="#E8A317" stroke-width="2" />
+  <path d="M1210 44 H1236 V70" fill="none" stroke="rgba(242,242,240,0.35)" stroke-width="2" />
+  <path d="M44 730 V756 H70" fill="none" stroke="rgba(242,242,240,0.35)" stroke-width="2" />
+  <path d="M1210 756 H1236 V730" fill="none" stroke="#E8A317" stroke-width="2" />
+
+  <!-- Header telemetry bar -->
+  <line x1="44" y1="112" x2="1236" y2="112" stroke="rgba(242,242,240,0.09)" />
+  <rect x="92" y="72" width="10" height="10" fill="#E8A317" />
+  <text x="116" y="83" fill="#E8A317" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="16" letter-spacing="2.2">PRJ.31 // PYTHON</text>
+  <text x="1188" y="83" text-anchor="end" fill="#8A8F98" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="15" letter-spacing="1.4">FAU-33/INV-CS-PROJECT-ALGORITHMS</text>
+
+  <!-- Vertical architectural divider -->
+  <line x1="830" y1="112" x2="830" y2="692" stroke="rgba(242,242,240,0.08)" />
+
+  <!-- Category schematic motif -->
+  
+      <g opacity="0.9" transform="translate(880, 165)">
+        <rect x="0" y="0" width="280" height="220" fill="#101216" stroke="rgba(242,242,240,0.14)" />
+        <polyline points="24,172 72,138 118,154 166,84 214,98 256,42" fill="none" stroke="#E8A317" stroke-width="2.5" />
+        <polyline points="24,186 88,162 142,126 196,134 256,88" fill="none" stroke="rgba(242,242,240,0.28)" stroke-width="1.5" stroke-dasharray="5 5" />
+        <circle cx="166" cy="84" r="5" fill="#0B0C0E" stroke="#E8A317" stroke-width="2" />
+        <circle cx="256" cy="42" r="5" fill="#E8A317" />
+        <line x1="24" y1="192" x2="256" y2="192" stroke="rgba(242,242,240,0.16)" />
+        <line x1="24" y1="30" x2="24" y2="192" stroke="rgba(242,242,240,0.16)" />
+      </g>
+
+  <!-- Primary title & description -->
+  <text x="92" y="212" fill="#8A8F98" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="15" letter-spacing="2.4">ESPECIFICAÇÃO TÉCNICA</text>
+  <text x="92" y="308" fill="#F2F2F0" font-family="'Syne', 'Segoe UI', sans-serif" font-weight="800" font-size="60" letter-spacing="-2">Project Algorithms</text>
+  <text x="92" y="386" fill="#8A8F98" font-family="'DM Sans', 'Segoe UI', sans-serif" font-size="22">Implementação de algoritmos clássicos em Python para</text>
+<text x="92" y="418" fill="#8A8F98" font-family="'DM Sans', 'Segoe UI', sans-serif" font-size="22">resolver…</text>
+
+  <!-- Stack tags -->
+  <g transform="translate(92, 612)">
+        <rect x="0" y="0" width="95" height="36" fill="#121418" stroke="rgba(242,242,240,0.18)" />
+        <text x="47.5" y="23" text-anchor="middle" fill="#EAEAEA" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="14" letter-spacing="1.4">PYTHON</text>
+      </g>
+
+  <!-- Footer rule -->
+  <line x1="44" y1="692" x2="1236" y2="692" stroke="rgba(242,242,240,0.09)" />
+  <text x="92" y="730" fill="#8A8F98" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="14" letter-spacing="1.8">FLÁVIO FÉLIX // ARQUIVO DE ENGENHARIA</text>
+  <text x="1188" y="730" text-anchor="end" fill="#E8A317" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="14" letter-spacing="1.8">OPEN SOURCE</text>
+</svg>
