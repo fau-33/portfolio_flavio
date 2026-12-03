@@ -1,7 +1,10 @@
 import {
   Cloud,
+  Code2,
   Cpu,
+  Database,
   Globe,
+  Layers,
   Server,
   ShieldCheck,
   Triangle,
@@ -25,39 +28,61 @@ const iconMap: Record<SkillIconKey, LucideIcon> = {
   workflow: Workflow,
   shield: ShieldCheck,
   cpu: Cpu,
+  database: Database,
+  layers: Layers,
+  code: Code2,
 };
 
 const stackGroups: StackGroup[] = [
   {
     code: 'SYS.FE',
     title: 'Frontend & Interface',
-    names: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Tailwind CSS'],
-    gridClass: 'grid-cols-2 sm:grid-cols-3',
-  },
-  {
-    code: 'SYS.BE',
-    title: 'Backend & Linguagens',
-    names: ['Node.js', 'Python', 'Java', 'Ruby'],
+    names: [
+      'TypeScript',
+      'JavaScript',
+      'React',
+      'Next.js',
+      'Tailwind CSS',
+      'TanStack Query',
+      'HTML5',
+      'CSS3',
+    ],
     gridClass: 'grid-cols-2 sm:grid-cols-4',
   },
   {
+    code: 'SYS.BE',
+    title: 'Backend, APIs & Linguagens',
+    names: [
+      'Node.js',
+      'NestJS',
+      'Go',
+      'Python',
+      'FastAPI',
+      'Java',
+      'Spring Boot',
+      'tRPC',
+      'APIs REST & JWT',
+    ],
+    gridClass: 'grid-cols-2 sm:grid-cols-3',
+  },
+  {
     code: 'SYS.DB',
-    title: 'Dados & Versionamento',
-    names: ['MySQL', 'MongoDB', 'Git'],
-    gridClass: 'grid-cols-1 sm:grid-cols-3',
+    title: 'Bancos de Dados & ORMs',
+    names: ['PostgreSQL', 'MySQL', 'MongoDB', 'Firebase', 'Supabase', 'Drizzle ORM'],
+    gridClass: 'grid-cols-2 sm:grid-cols-3',
   },
   {
     code: 'SYS.CLOUD',
     title: 'Cloud, DevOps & IA',
     names: [
       'Docker',
-      'AWS',
       'Oracle Cloud (OCI)',
+      'AWS',
       'Vercel',
       'Render',
-      'GitHub Actions',
-      'APIs REST & JWT',
-      'IA Generativa / Automação',
+      'Git & GitHub Actions',
+      'Swagger / OpenAPI',
+      'Agentes de IA & Gemini',
     ],
     gridClass: 'grid-cols-1 sm:grid-cols-2',
   },
@@ -132,7 +157,7 @@ export default function AboutAndStack() {
                   {profile.name}
                 </h3>
                 <p className="mt-1 font-mono text-[0.72rem] uppercase tracking-[0.12em] text-[#8A8F98]">
-                  Full Stack Engineering
+                  Full Stack & AI Engineering
                 </p>
                 <a
                   href={profile.cvUrl}

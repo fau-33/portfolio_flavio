@@ -17,7 +17,10 @@ export type SkillIconKey =
   | 'globe'
   | 'workflow'
   | 'shield'
-  | 'cpu';
+  | 'cpu'
+  | 'database'
+  | 'layers'
+  | 'code';
 
 export interface Skill {
   name: string;
@@ -65,10 +68,10 @@ export const profile: PortfolioProfile = {
   taglinePrefix: 'Eu construo experiências para a',
   typingWords: ['Inovação.', 'Eficiência.', 'Experiência.', 'Sua Ideia.'],
   heroSummary:
-    'Sou um desenvolvedor apaixonado por criar soluções digitais inovadoras e experiências de usuário memoráveis. Especializado em tecnologias modernas para construir aplicações web robustas e escaláveis.',
+    'Desenvolvedor Full Stack com mais de 7 anos de experiência construindo plataformas web, APIs RESTful, arquiteturas escaláveis e automações com Inteligência Artificial — do conceito ao deploy em produção.',
   aboutParagraphs: [
-    'Olá! Sou Flávio, um entusiasta da tecnologia com um forte foco em desenvolvimento Full Stack. Minha jornada na programação começou com um simples "Hello, World!" e desde então, tenho me dedicado a aprender e dominar as ferramentas que moldam a web moderna, do Frontend ao Backend.',
-    'Acredito que a melhor forma de aprender é construindo. Por isso, estou sempre envolvido em novos projetos, seja para aprimorar minhas habilidades ou para transformar ideias em realidade. Tenho experiência em todo o ciclo de vida do desenvolvimento de software, desde o conceito inicial até o deploy em produção.',
+    'Sou Flávio Félix, Desenvolvedor Full Stack com mais de 7 anos de atuação em sistemas web, arquitetura de software, automação de processos e integrações com IA. À frente da ZyonTech, desenvolvo ERPs, CRMs, painéis administrativos e plataformas escaláveis com React, Next.js, TypeScript, Node.js, Go, Python e PostgreSQL; anteriormente, atuei por 7 anos na CodeAces evoluindo aplicações web, performance e SEO técnico em produção.',
+    'Graduado em Análise e Desenvolvimento de Sistemas (Estácio), formado em Desenvolvimento Web Full Stack (Trybe), Pós-Graduado em Arquitetura de Inteligência Artificial e certificado Oracle OCI AI Foundations (2026). Atuo de ponta a ponta — modelagem relacional, APIs multi-tenant, agentes com Google Gemini, containers Docker e deploy em nuvem.',
   ],
   contact: {
     eyebrow: 'Qual o próximo passo?',
@@ -90,82 +93,108 @@ export const profile: PortfolioProfile = {
 
 export const skills: Skill[] = [
   {
+    name: 'TypeScript',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
+  },
+  {
     name: 'JavaScript',
-    level: 90,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
   },
   {
     name: 'React',
-    level: 85,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
   },
   {
-    name: 'Node.js',
-    level: 80,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
+    name: 'Next.js',
+    iconKey: 'layers',
   },
   {
-    name: 'Python',
-    level: 75,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
+    name: 'Tailwind CSS',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg',
   },
   {
-    name: 'Docker',
-    level: 70,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg',
-  },
-  {
-    name: 'MySQL',
-    level: 85,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg',
+    name: 'TanStack Query',
+    iconKey: 'layers',
   },
   {
     name: 'HTML5',
-    level: 95,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
   },
   {
     name: 'CSS3',
-    level: 90,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg',
   },
   {
+    name: 'Node.js',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
+  },
+  {
+    name: 'NestJS',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg',
+  },
+  {
+    name: 'Go',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg',
+  },
+  {
+    name: 'Python',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
+  },
+  {
+    name: 'FastAPI',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg',
+  },
+  {
     name: 'Java',
-    level: 65,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg',
   },
   {
-    name: 'Git',
-    level: 85,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg',
+    name: 'Spring Boot',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
   },
   {
-    name: 'Ruby',
-    level: 45,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg',
+    name: 'tRPC',
+    iconKey: 'code',
   },
   {
-    name: 'TypeScript',
-    level: 80,
-    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
+    name: 'APIs REST & JWT',
+    iconKey: 'shield',
+  },
+  {
+    name: 'PostgreSQL',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg',
+  },
+  {
+    name: 'MySQL',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg',
   },
   {
     name: 'MongoDB',
-    level: 75,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg',
   },
   {
-    name: 'Tailwind CSS',
-    level: 70,
-    iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSDKn3vA2YUbXzN0ZC3gALWJ08gJN-Drl15w&s',
+    name: 'Firebase',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg',
   },
   {
-    name: 'AWS',
-    iconKey: 'cloud',
+    name: 'Supabase',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg',
+  },
+  {
+    name: 'Drizzle ORM',
+    iconKey: 'database',
+  },
+  {
+    name: 'Docker',
+    iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg',
   },
   {
     name: 'Oracle Cloud (OCI)',
     iconKey: 'server',
+  },
+  {
+    name: 'AWS',
+    iconKey: 'cloud',
   },
   {
     name: 'Vercel',
@@ -176,15 +205,15 @@ export const skills: Skill[] = [
     iconKey: 'globe',
   },
   {
-    name: 'GitHub Actions',
+    name: 'Git & GitHub Actions',
     iconKey: 'workflow',
   },
   {
-    name: 'APIs REST & JWT',
-    iconKey: 'shield',
+    name: 'Swagger / OpenAPI',
+    iconKey: 'code',
   },
   {
-    name: 'IA Generativa / Automação',
+    name: 'Agentes de IA & Gemini',
     iconKey: 'cpu',
   },
 ];
